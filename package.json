@@ -1,0 +1,11 @@
+{
+  "name": "oo-js-exercise",
+  "version": "1.0.0",
+  "description": "Exercício de Programação Orientada a Objetos em JavaScript",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
